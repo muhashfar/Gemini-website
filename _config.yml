@@ -1,0 +1,21 @@
+title: "Dikshant — 2D Animator & Motion Designer"
+description: "Vibrant indie 2D animator, motion designer, and video editor portfolio with interactive showreel, project case studies, and custom illustrations."
+baseurl: ""
+url: ""
+
+author:
+  name: "Dikshant"
+  email: "hello@dikshant.com"
+  location: "India"
+
+markdown: kramdown
+highlighter: rouge
+exclude:
+  - node_modules
+  - package.json
+  - package-lock.json
+  - tsconfig.json
+  - vite.config.ts
+  - src/App.tsx
+  - src/main.tsx
+  - dist

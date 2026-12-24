@@ -1,0 +1,39 @@
+- id: run
+  title: "RUN!"
+  category: "2D Animation"
+  year: "2026"
+  duration: "01:18"
+  fps: "24 fps (on 2s)"
+  tools: "Toon Boom Harmony · Photoshop · After Effects"
+  image: "/src/assets/images/project_run_1798135288044.jpg"
+  summary: "High-energy chase sequence animated frame-by-frame with dry-brush ink lines and explosive yellow splashes."
+
+- id: daydreams
+  title: "DAYDREAMS"
+  category: "Motion Graphics"
+  year: "2025"
+  duration: "00:54"
+  fps: "24 fps"
+  tools: "After Effects · Illustrator · Photoshop"
+  image: "/src/assets/images/project_daydreams_1798135288343.jpg"
+  summary: "Lo-fi visual loop following a cozy TV-headed character drifting through sunlit afternoons."
+
+- id: lost-signal
+  title: "LOST SIGNAL"
+  category: "Animated Short"
+  year: "2026"
+  duration: "02:45"
+  fps: "24 fps (on 1s & 2s)"
+  tools: "Toon Boom Harmony · Blender · After Effects"
+  image: "/src/assets/images/project_lost_signal_1798135288184.jpg"
+  summary: "An atmospheric indie short about a lone courier racing across fractured twilight skylines."
+
+- id: groovy-tunes
+  title: "GROOVY TUNES"
+  category: "Music Video"
+  year: "2025"
+  duration: "02:12"
+  fps: "12 / 24 fps"
+  tools: "Adobe Animate · After Effects · Premiere Pro"
+  image: "/src/assets/images/project_groovy_tunes_1798135289182.jpg"
+  summary: "Playful beat-synced animated music video starring a blissed-out frog grooving to neon melodies."

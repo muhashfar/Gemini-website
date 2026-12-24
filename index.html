@@ -1,0 +1,1007 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dikshant — 2D Animator &amp; Motion Designer</title>
+    <meta
+      name="description"
+      content="Vibrant indie 2D animator, motion designer, and video editor portfolio with interactive showreel, project case-study modals, custom illustrations, and Jekyll/GitHub Pages support."
+    />
+    <meta property="og:title" content="Dikshant — 2D Animator &amp; Motion Designer" />
+    <meta
+      property="og:description"
+      content="Vibrant indie 2D animator, motion designer, and video editor portfolio with interactive showreel, project case-study modals, and custom illustrations."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Permanent+Marker&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Top-Left Organic Purple Paint Splash -->
+    <svg
+      class="hero-paint-top-left"
+      viewBox="0 0 600 400"
+      fill="none"
+      aria-hidden="true"
+    >
+      <path
+        d="M-30,-20 L430,-20 C410,60 325,115 245,140 C175,162 128,238 72,272 C24,300 -10,335 -30,360 Z"
+        fill="#6C38FF"
+      />
+      <ellipse cx="145" cy="212" rx="18" ry="11" transform="rotate(-18 145 212)" fill="#6C38FF" />
+      <circle cx="94" cy="296" r="10" fill="#6C38FF" />
+      <circle cx="290" cy="148" r="6" fill="#6C38FF" />
+    </svg>
+
+    <!-- Sticky Header (3-Zone Top Bar) -->
+    <header class="site-header" id="site-header">
+      <a href="#home" class="brand-logo">DIKSHANT.</a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active" data-nav="home">Home</a>
+        <a href="#projects" class="nav-link" data-nav="projects">Projects</a>
+        <a href="#about" class="nav-link" data-nav="about">About</a>
+        <button type="button" class="nav-link" data-open-modal="blog-modal">Blog</button>
+        <button type="button" class="nav-link" data-open-modal="contact-modal">Contact</button>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-orb-btn"
+        id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-drawer"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+    </header>
+
+    <main class="page-shell" id="home">
+      <!-- HERO SECTION -->
+      <section class="hero-section" aria-label="Introduction">
+        <!-- Decorative Blue Splash Bottom-Left -->
+        <svg class="hero-splash-blue" viewBox="0 0 360 160" fill="none" aria-hidden="true">
+          <path
+            d="M-20,50 C35,38 78,68 122,94 C172,124 234,116 268,144 L268,175 L-20,175 Z"
+            fill="#2EA8FF"
+            opacity="0.92"
+          />
+          <circle cx="152" cy="70" r="6" fill="#2EA8FF" />
+          <circle cx="246" cy="108" r="5" fill="#2EA8FF" />
+        </svg>
+
+        <!-- Decorative Left White Arrow Curl -->
+        <svg
+          class="doodle-abs hidden md:block"
+          style="left: -4px; bottom: 132px; width: 64px;"
+          viewBox="0 0 80 110"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path
+            d="M52 10 C12 22 8 76 48 92"
+            stroke="#FFFFFF"
+            stroke-width="3.2"
+            stroke-linecap="round"
+          />
+          <path
+            d="M35 80 L50 93 L33 102"
+            stroke="#FFFFFF"
+            stroke-width="3.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+
+        <!-- Hero Copy Left -->
+        <div class="hero-copy">
+          <div class="hero-hey-row">
+            <div class="relative inline-flex items-center">
+              <span class="hero-hey">Hey,</span>
+              <svg
+                width="36"
+                height="28"
+                viewBox="0 0 40 30"
+                fill="none"
+                aria-hidden="true"
+                style="margin: 26px 0 0 -10px;"
+              >
+                <path
+                  d="M4 4 C8 16 18 22 32 22"
+                  stroke="#fff"
+                  stroke-width="2.6"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M24 16 L34 22 L25 27"
+                  stroke="#fff"
+                  stroke-width="2.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <span class="hero-im">I'm</span>
+            <!-- Lime Crown Doodle -->
+            <svg
+              class="wobble"
+              width="58"
+              height="44"
+              viewBox="0 0 64 46"
+              fill="none"
+              aria-hidden="true"
+              style="margin-left: 14px; margin-bottom: 18px;"
+            >
+              <path
+                d="M10 38 L8 14 L24 26 L34 8 L44 26 L56 14 L52 38 Z"
+                stroke="#D2F81A"
+                stroke-width="3.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+
+          <div class="hero-title-wrap">
+            <h1 class="hero-title">DIKSHANT</h1>
+            <svg
+              class="hero-lime-brush"
+              viewBox="0 0 520 34"
+              fill="none"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M8 22 C130 14 310 10 510 16"
+                stroke="#D2F81A"
+                stroke-width="11"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+
+          <p class="hero-subtitle">
+            <span>2D Animator</span>
+            <span class="dot-lime" aria-hidden="true">&bull;</span>
+            <span>Motion Designer</span>
+            <span class="dot-lime" aria-hidden="true">&bull;</span>
+            <span>Video Editor</span>
+          </p>
+
+          <div class="hero-ctas">
+            <button type="button" class="btn-lime" data-open-modal="showreel-modal">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <polygon points="6,4 20,12 6,20" />
+              </svg>
+              <span>Watch Showreel</span>
+            </button>
+            <a href="#projects" class="btn-outline-pill">
+              <span>View Projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="8 7 17 7 17 16" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Hero Small Lime Smiley + Lightning Bolt -->
+          <svg
+            class="doodle-abs hidden lg:block pulse-soft"
+            style="right: -36px; bottom: -46px; width: 48px;"
+            viewBox="0 0 54 54"
+            fill="none"
+            aria-hidden="true"
+          >
+            <circle cx="27" cy="27" r="22" stroke="#D2F81A" stroke-width="3.2" />
+            <circle cx="20" cy="22" r="2.6" fill="#D2F81A" />
+            <circle cx="34" cy="22" r="2.6" fill="#D2F81A" />
+            <path d="M17 32 C21 39 33 39 37 32" stroke="#D2F81A" stroke-width="3" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <!-- Hero Character Art Right -->
+        <div class="hero-art">
+          <!-- Orange Splash Behind Right Edge -->
+          <svg class="hero-splash-orange" viewBox="0 0 320 420" fill="none" aria-hidden="true">
+            <path
+              d="M210,18 C165,45 148,118 110,180 C82,226 116,288 158,334 C204,384 260,398 330,400 L330,0 Z"
+              fill="#F25C3B"
+              opacity="0.92"
+            />
+            <circle cx="118" cy="128" r="8" fill="#F25C3B" />
+          </svg>
+
+          <!-- Floating Yellow Star -->
+          <svg
+            class="doodle-abs spin-slow"
+            style="top: 4px; right: 74px; width: 42px;"
+            viewBox="0 0 50 50"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M25 4 L31 18 L46 20 L35 30 L38 45 L25 38 L12 45 L15 30 L4 20 L19 18 Z"
+              fill="#FFD52E"
+            />
+          </svg>
+
+          <!-- Blue Squiggle Right -->
+          <svg
+            class="doodle-abs hidden sm:block wobble"
+            style="top: 72px; right: -4px; width: 62px;"
+            viewBox="0 0 70 40"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M6 12 C22 2 20 34 38 22 C54 12 46 36 64 26"
+              stroke="#36B5FF"
+              stroke-width="3.2"
+              stroke-linecap="round"
+            />
+          </svg>
+
+          <!-- Lime Lightning Bolt -->
+          <svg
+            class="doodle-abs pulse-soft"
+            style="left: 16px; bottom: 18px; width: 46px;"
+            viewBox="0 0 46 60"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path d="M26 2 L4 34 H22 L16 58 L42 24 H24 Z" fill="#D2F81A" />
+          </svg>
+
+          <!-- Comic Blue Speech Bubble -->
+          <div class="speech-bubble" aria-hidden="true">
+            <svg viewBox="0 0 180 142" fill="none">
+              <path
+                d="M90 12 C42 12 10 38 10 68 C10 92 31 111 62 117 L56 138 L86 120 C135 120 170 98 170 68 C170 38 138 12 90 12 Z"
+                fill="#38B6FF"
+                stroke="#0B0C10"
+                stroke-width="4"
+                stroke-linejoin="round"
+              />
+              <text x="90" y="54" text-anchor="middle" fill="#0B0C10" font-family="Permanent Marker, sans-serif" font-size="16">LET'S CREATE</text>
+              <text x="90" y="75" text-anchor="middle" fill="#0B0C10" font-family="Permanent Marker, sans-serif" font-size="16">SOMETHING</text>
+              <text x="90" y="96" text-anchor="middle" fill="#0B0C10" font-family="Permanent Marker, sans-serif" font-size="16">AWESOME!</text>
+            </svg>
+          </div>
+
+          <!-- Hero Illustrated Cutout -->
+          <div class="hero-character-wrap" data-parallax="0.03">
+            <img
+              src="/src/assets/images/hero_dikshant_cutout.png"
+              alt="Illustrated portrait of Dikshant winking and waving in a purple hoodie"
+              class="hero-character-img"
+              referrerpolicy="no-referrer"
+            />
+          </div>
+
+          <!-- Interactive Clapperboard (Opens Showreel!) -->
+          <button
+            type="button"
+            class="hero-clapper"
+            data-open-modal="showreel-modal"
+            aria-label="Open showreel player"
+            style="background: none; border: none; padding: 0;"
+          >
+            <svg viewBox="0 0 140 120" fill="none">
+              <g class="clapper-top">
+                <rect x="14" y="24" width="112" height="22" rx="4" fill="#FFFFFF" stroke="#0B0C10" stroke-width="5" />
+                <path d="M28 24 L42 46 M54 24 L68 46 M80 24 L94 46 M106 24 L118 43" stroke="#0B0C10" stroke-width="9" />
+              </g>
+              <rect x="14" y="46" width="112" height="62" rx="8" fill="#151720" stroke="#0B0C10" stroke-width="5" />
+              <polygon points="58,62 90,77 58,92" fill="#FFFFFF" />
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- Scroll Down Trigger -->
+      <button type="button" class="scroll-cue" id="scroll-down-btn" aria-label="Scroll down to showreel">
+        <span class="mouse-pill" aria-hidden="true">
+          <span class="mouse-dot"></span>
+        </span>
+        <span>Scroll Down</span>
+      </button>
+
+      <!-- SHOWREEL SECTION -->
+      <section class="section-card reveal" id="showreel" aria-labelledby="showreel-heading">
+        <div class="showreel-grid">
+          <div>
+            <div class="showreel-title-row">
+              <svg width="32" height="32" viewBox="0 0 36 36" fill="none" class="wobble" aria-hidden="true">
+                <path
+                  d="M18 3 L22 13 L33 14 L24.5 21 L27 32 L18 26 L9 32 L11.5 21 L3 14 L14 13 Z"
+                  stroke="#8B5CF6"
+                  stroke-width="2.8"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <h2 id="showreel-heading" class="section-heading">SHOWREEL</h2>
+            </div>
+            <p class="showreel-copy">
+              A quick glimpse of my work and my love for bringing stories to life.
+            </p>
+            <button type="button" class="link-lime" data-open-modal="showreel-modal">
+              <span>Watch Now</span>
+              <svg width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="2" />
+                <polygon points="12,9.5 19,14 12,18.5" fill="currentColor" />
+              </svg>
+            </button>
+          </div>
+
+          <button
+            type="button"
+            class="showreel-frame"
+            data-open-modal="showreel-modal"
+            aria-label="Play Dikshant 2D Animation Showreel"
+          >
+            <img
+              src="/src/assets/images/showreel_sunset_city_1798135286386.jpg"
+              alt="Showreel preview frame of a traveler watching a glowing red sun over a stylized purple city skyline"
+              referrerpolicy="no-referrer"
+            />
+            <span class="showreel-play-btn" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="7,4 21,12 7,20" />
+              </svg>
+            </span>
+          </button>
+        </div>
+
+        <!-- Subtle Purple Burst Lines Right -->
+        <svg
+          class="doodle-abs hidden lg:block"
+          style="right: 12px; top: 50%; transform: translateY(-50%); width: 32px;"
+          viewBox="0 0 40 80"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path d="M6 16 L30 6 M8 40 L34 40 M6 64 L28 74" stroke="#7C5CFF" stroke-width="4" stroke-linecap="round" />
+        </svg>
+      </section>
+
+      <!-- FEATURED PROJECTS SECTION -->
+      <section class="section-card reveal" id="projects" aria-labelledby="projects-heading">
+        <!-- Cute Orange Rabbit Doodle Peeking Right -->
+        <svg
+          class="doodle-abs hidden md:block wobble"
+          style="right: 14px; top: -38px; width: 58px;"
+          viewBox="0 0 70 76"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path
+            d="M22 36 C12 10 22 4 30 22 C36 18 44 18 50 22 C58 4 68 10 58 36 C64 52 54 68 40 68 C26 68 16 52 22 36 Z"
+            stroke="#FF6B4A"
+            stroke-width="3.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <circle cx="31" cy="42" r="2.6" fill="#FF6B4A" />
+          <circle cx="49" cy="42" r="2.6" fill="#FF6B4A" />
+          <path d="M34 52 Q40 58 46 52" stroke="#FF6B4A" stroke-width="3" stroke-linecap="round" />
+        </svg>
+
+        <div class="projects-header">
+          <div class="projects-title-wrap">
+            <h2 id="projects-heading" class="section-heading">FEATURED PROJECTS</h2>
+            <svg width="64" height="22" viewBox="0 0 72 24" fill="none" class="hidden sm:block" aria-hidden="true">
+              <path
+                d="M4 14 C16 2 24 22 38 12 C52 2 58 18 68 10"
+                stroke="#7C5CFF"
+                stroke-width="4"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+          <button type="button" class="link-lime" data-open-modal="all-projects-modal">
+            <span>View All Projects</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="13 6 19 12 13 18" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="projects-grid">
+          <button type="button" class="project-card" data-project-id="run">
+            <div class="project-thumb">
+              <img
+                src="/src/assets/images/project_run_1798135288044.jpg"
+                alt="RUN! — 2D animated character sprinting against a bold yellow ink splash"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3 class="project-title">RUN!</h3>
+                <p class="project-cat">2D Animation</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="8 7 17 7 17 16" />
+                </svg>
+              </span>
+            </div>
+          </button>
+
+          <button type="button" class="project-card" data-project-id="daydreams">
+            <div class="project-thumb">
+              <img
+                src="/src/assets/images/project_daydreams_1798135288343.jpg"
+                alt="DAYDREAMS — retro smiling TV-head character among potted studio plants"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3 class="project-title">DAYDREAMS</h3>
+                <p class="project-cat">Motion Graphics</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="8 7 17 7 17 16" />
+                </svg>
+              </span>
+            </div>
+          </button>
+
+          <button type="button" class="project-card" data-project-id="lost-signal">
+            <div class="project-thumb">
+              <img
+                src="/src/assets/images/project_lost_signal_1798135288184.jpg"
+                alt="LOST SIGNAL — hooded traveler running across crimson and electric purple shards"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3 class="project-title">LOST SIGNAL</h3>
+                <p class="project-cat">Animated Short</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="8 7 17 7 17 16" />
+                </svg>
+              </span>
+            </div>
+          </button>
+
+          <button type="button" class="project-card" data-project-id="groovy-tunes">
+            <div class="project-thumb">
+              <img
+                src="/src/assets/images/project_groovy_tunes_1798135289182.jpg"
+                alt="GROOVY TUNES — cute lime-green frog vibing with headphones and floating musical notes"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3 class="project-title">GROOVY TUNES</h3>
+                <p class="project-cat">Music Video</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="8 7 17 7 17 16" />
+                </svg>
+              </span>
+            </div>
+          </button>
+        </div>
+
+        <!-- Subtle Lime Zig-Zag Left Edge -->
+        <svg
+          class="doodle-abs hidden sm:block"
+          style="left: -14px; bottom: -22px; width: 46px;"
+          viewBox="0 0 54 44"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path d="M6 34 L18 10 L26 30 L38 6 L48 26" stroke="#D2F81A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </section>
+
+      <!-- SKILLS SECTION -->
+      <section class="section-card reveal" id="skills" aria-labelledby="skills-heading">
+        <div class="skills-row">
+          <div style="min-width: 118px;">
+            <h2 id="skills-heading" class="section-heading">SKILLS</h2>
+            <svg width="78" height="16" viewBox="0 0 80 18" fill="none" aria-hidden="true">
+              <path d="M4 12 Q40 2 76 10" stroke="#7C5CFF" stroke-width="4.5" stroke-linecap="round" />
+            </svg>
+          </div>
+
+          <div class="skills-grid" role="list">
+            <button type="button" class="skill-item" data-skill="harmony" role="listitem">
+              <span class="skill-badge" aria-hidden="true">
+                <svg width="56" height="56" viewBox="0 0 60 60">
+                  <polygon points="30,3 54,17 54,43 30,57 6,43 6,17" fill="#0B5F96" stroke="#28A9E0" stroke-width="3" />
+                  <text x="30" y="39" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="26">H</text>
+                </svg>
+              </span>
+              <span class="skill-label">Toon Boom Harmony</span>
+            </button>
+
+            <button type="button" class="skill-item" data-skill="ae" role="listitem">
+              <span class="skill-badge" aria-hidden="true">
+                <svg width="56" height="56" viewBox="0 0 60 60">
+                  <rect x="4" y="4" width="52" height="52" rx="12" fill="#0B0530" stroke="#9999FF" stroke-width="2.5" />
+                  <text x="30" y="39" text-anchor="middle" fill="#A5A5FF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="24">Ae</text>
+                </svg>
+              </span>
+              <span class="skill-label">Adobe After Effects</span>
+            </button>
+
+            <button type="button" class="skill-item" data-skill="animate" role="listitem">
+              <span class="skill-badge" aria-hidden="true">
+                <svg width="56" height="56" viewBox="0 0 60 60">
+                  <rect x="4" y="4" width="52" height="52" rx="12" fill="#2A0904" stroke="#FF6B42" stroke-width="2.5" />
+                  <text x="30" y="39" text-anchor="middle" fill="#FF7345" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="24">An</text>
+                </svg>
+              </span>
+              <span class="skill-label">Adobe Animate</span>
+            </button>
+
+            <button type="button" class="skill-item" data-skill="photoshop" role="listitem">
+              <span class="skill-badge" aria-hidden="true">
+                <svg width="56" height="56" viewBox="0 0 60 60">
+                  <rect x="4" y="4" width="52" height="52" rx="12" fill="#041E36" stroke="#31A8FF" stroke-width="2.5" />
+                  <text x="30" y="39" text-anchor="middle" fill="#31A8FF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="24">Ps</text>
+                </svg>
+              </span>
+              <span class="skill-label">Adobe Photoshop</span>
+            </button>
+
+            <button type="button" class="skill-item" data-skill="blender" role="listitem">
+              <span class="skill-badge" aria-hidden="true">
+                <svg width="56" height="56" viewBox="0 0 64 64" fill="none">
+                  <path d="M12 24 L34 12 L40 20" stroke="#F5792A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M8 38 L24 28" stroke="#F5792A" stroke-width="7" stroke-linecap="round" />
+                  <circle cx="38" cy="36" r="14" stroke="#F5792A" stroke-width="7" fill="none" />
+                  <circle cx="38" cy="36" r="6.5" fill="#2B88D8" />
+                </svg>
+              </span>
+              <span class="skill-label">Blender</span>
+            </button>
+
+            <button type="button" class="skill-item" data-skill="premiere" role="listitem">
+              <span class="skill-badge" aria-hidden="true">
+                <svg width="56" height="56" viewBox="0 0 60 60">
+                  <rect x="4" y="4" width="52" height="52" rx="12" fill="#1C0536" stroke="#A06BFF" stroke-width="2.5" />
+                  <text x="30" y="39" text-anchor="middle" fill="#A06BFF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="24">Pr</text>
+                </svg>
+              </span>
+              <span class="skill-label">Premiere Pro</span>
+            </button>
+          </div>
+
+          <!-- Expressive Purple Curl Loop Right -->
+          <svg
+            class="hidden xl:block wobble"
+            width="86"
+            height="74"
+            viewBox="0 0 100 80"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M8 62 C36 68 48 16 28 16 C12 16 22 66 56 60 C82 54 90 14 70 16 C56 18 68 54 92 50"
+              stroke="#7C3AED"
+              stroke-width="4.6"
+              stroke-linecap="round"
+            />
+          </svg>
+        </div>
+
+        <div class="skill-detail-strip hidden" id="skill-detail-strip" aria-live="polite">
+          <div>
+            <strong id="skill-detail-title" style="color: var(--lime);"></strong>
+            <span id="skill-detail-desc" style="margin-left: 10px;"></span>
+          </div>
+          <span id="skill-detail-exp" style="font-weight: 600; color: #c8beff;"></span>
+        </div>
+      </section>
+
+      <!-- ABOUT ME SECTION -->
+      <section class="section-card reveal" id="about" aria-labelledby="about-heading">
+        <div class="about-grid">
+          <button
+            type="button"
+            class="about-poster"
+            data-open-modal="about-modal"
+            aria-label="Open full About Dikshant story"
+            style="border: none; text-align: left;"
+          >
+            <div class="about-poster-words" aria-hidden="true">
+              <span>FOCUS</span>
+              <span>DISCIPLINE</span>
+              <span>CONSISTENCY</span>
+            </div>
+
+            <svg class="about-poster-crown" viewBox="0 0 64 46" fill="none" aria-hidden="true">
+              <path
+                d="M10 38 L8 14 L24 26 L34 8 L44 26 L56 14 L52 38 Z"
+                stroke="#0B0C10"
+                stroke-width="4.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+
+            <img
+              src="/src/assets/images/about_dikshant_ink.png"
+              alt="Black and white inked sketch portrait of Dikshant smiling"
+              class="about-poster-portrait"
+              referrerpolicy="no-referrer"
+            />
+          </button>
+
+          <div class="relative">
+            <h2 id="about-heading" class="section-heading">ABOUT ME</h2>
+            <p class="about-copy">
+              I'm Dikshant, a 2D Animator and Motion Designer who loves turning ideas into playful, impactful visuals. I enjoy telling stories that entertain, connect and leave a lasting impression.
+            </p>
+            <button type="button" class="link-lime" data-open-modal="about-modal">
+              <span>Know More About Me</span>
+              <svg width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="2" />
+                <line x1="9" y1="14" x2="18" y2="14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                <polyline points="14,10 18.5,14 14,18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <!-- Thick Purple Zigzag Scribble Right -->
+            <svg
+              class="doodle-abs hidden lg:block"
+              style="right: 0; bottom: 8px; width: 120px;"
+              viewBox="0 0 130 42"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M6 34 L34 10 L42 32 L78 12 L84 30 L122 8"
+                stroke="#7C3AED"
+                stroke-width="6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="site-footer" id="contact">
+        <div>
+          <button type="button" class="footer-headline" data-open-modal="contact-modal">
+            LET'S MAKE<br />
+            SOMETHING
+            <span class="dope-wrap">
+              DOPE!
+              <svg class="dope-oval" viewBox="0 0 140 60" fill="none" aria-hidden="true">
+                <ellipse
+                  cx="70"
+                  cy="30"
+                  rx="64"
+                  ry="24"
+                  transform="rotate(-3 70 30)"
+                  stroke="#7C3AED"
+                  stroke-width="4"
+                />
+              </svg>
+            </span>
+          </button>
+        </div>
+
+        <div class="footer-contact-list">
+          <button type="button" class="footer-contact-item" id="copy-email-btn" title="Click to copy email">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <polyline points="3 7 12 13 21 7" />
+            </svg>
+            <span>hello@dikshant.com</span>
+          </button>
+
+          <div class="footer-contact-item" style="cursor: default;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z" />
+              <circle cx="12" cy="11" r="2.2" />
+            </svg>
+            <span>India</span>
+          </div>
+        </div>
+
+        <div class="social-row">
+          <a href="#contact" class="social-circle" data-social="Instagram" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+          <a href="#contact" class="social-circle" data-social="Dribbble" aria-label="Dribbble">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9.5" />
+              <path d="M8.5 3.2 C13 9.5 15.5 14 16.8 20.6" />
+              <path d="M3 10.6 C8.6 10.4 14 9 19.2 5.4" />
+              <path d="M5.2 18.6 C9.6 14 14.5 13 21.4 13.8" />
+            </svg>
+          </a>
+          <a href="#contact" class="social-circle" data-social="YouTube" aria-label="YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M21.8 8.001s-.2-1.4-.8-2c-.8-.8-1.7-.8-2.1-.9C15.9 4.9 12 4.9 12 4.9s-3.9 0-6.9.2c-.4.1-1.3.1-2.1.9-.6.6-.8 2-.8 2S2 9.6 2 11.2v1.5c0 1.6.2 3.2.2 3.2s.2 1.4.8 2c.8.8 1.8.8 2.3.9 1.7.1 6.7.2 6.7.2s3.9 0 6.9-.2c.4-.1 1.3-.1 2.1-.9.6-.6.8-2 .8-2s.2-1.6.2-3.2v-1.5c0-1.6-.2-3.2-.2-3.2zM10 14.8V9.2l5.2 2.8-5.2 2.8z" />
+            </svg>
+          </a>
+          <a href="#contact" class="social-circle" data-social="LinkedIn" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M6.5 8.5v10H3.2v-10h3.3zM4.9 3.6c1.1 0 1.9.8 1.9 1.8s-.8 1.8-1.9 1.8-1.9-.8-1.9-1.8.8-1.8 1.9-1.8zM20.8 18.5h-3.3v-5.2c0-1.2-.4-2.1-1.6-2.1-.9 0-1.4.6-1.6 1.2-.1.2-.1.5-.1.8v5.3h-3.3s0-8.6 0-9.5h3.3v1.4c.4-.7 1.2-1.6 3-1.6 2.2 0 3.6 1.4 3.6 4.4v5.3z" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Blue Peace-Sign Mascot Peeking Bottom-Right -->
+        <svg class="footer-mascot" viewBox="0 0 130 130" fill="none" aria-hidden="true">
+          <!-- Heart -->
+          <path
+            d="M104 20 C104 12 94 12 94 20 C94 28 104 34 104 34 C104 34 114 28 114 20 C114 12 104 12 104 20 Z"
+            stroke="#36B5FF"
+            stroke-width="3"
+            fill="none"
+          />
+          <!-- Peace hand -->
+          <path
+            d="M36 62 L24 34 C22 28 30 25 33 31 L42 52 L44 28 C44 22 52 22 52 28 L52 60 Z"
+            fill="#36B5FF"
+            stroke="#0B0C10"
+            stroke-width="3.5"
+            stroke-linejoin="round"
+          />
+          <!-- Blue happy blob body -->
+          <path
+            d="M28 130 C24 88 46 66 78 66 C110 66 126 90 124 130 Z"
+            fill="#36B5FF"
+            stroke="#0B0C10"
+            stroke-width="4"
+          />
+          <circle cx="64" cy="96" r="4.5" fill="#0B0C10" />
+          <circle cx="94" cy="94" r="4.5" fill="#0B0C10" />
+          <path d="M62 108 C72 124 92 122 100 106 Z" fill="#0B0C10" />
+          <path d="M74 117 Q82 112 90 116" stroke="#36B5FF" stroke-width="3" stroke-linecap="round" />
+        </svg>
+      </footer>
+    </main>
+
+    <!-- FULL-SCREEN NAVIGATION DRAWER -->
+    <div class="drawer-overlay" id="nav-drawer" aria-hidden="true" role="dialog" aria-label="Site navigation">
+      <button type="button" class="modal-close" id="drawer-close" aria-label="Close navigation menu" style="position: fixed; top: 24px; right: 24px;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <line x1="6" y1="6" x2="18" y2="18" />
+          <line x1="18" y1="6" x2="6" y2="18" />
+        </svg>
+      </button>
+      <a href="#home" class="drawer-link" data-drawer-close>Home</a>
+      <button type="button" class="drawer-link" data-drawer-modal="showreel-modal">Showreel</button>
+      <button type="button" class="drawer-link" data-drawer-modal="all-projects-modal">Projects</button>
+      <button type="button" class="drawer-link" data-drawer-modal="about-modal">About</button>
+      <button type="button" class="drawer-link" data-drawer-modal="blog-modal">Blog</button>
+      <button type="button" class="drawer-link" data-drawer-modal="contact-modal">Contact</button>
+    </div>
+
+    <!-- SHOWREEL MODAL -->
+    <div class="modal-backdrop" id="showreel-modal" role="dialog" aria-modal="true" aria-labelledby="reel-modal-title">
+      <div class="modal-dialog">
+        <button type="button" class="modal-close" data-close-modal aria-label="Close showreel modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+        <div style="margin-bottom: 16px; padding-right: 48px;">
+          <h3 id="reel-modal-title" class="section-heading" style="font-size: 1.85rem;">2026 Animation Showreel</h3>
+          <p style="margin: 6px 0 0; color: var(--text-muted); font-size: 0.92rem;">
+            Interactive storyboard reel · 2D character animation, motion design &amp; compositing
+          </p>
+        </div>
+
+        <div class="reel-stage" id="reel-stage">
+          <!-- Slides injected by JS -->
+        </div>
+
+        <div class="reel-progress-track" id="reel-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="reel-progress-fill" id="reel-progress-fill"></div>
+        </div>
+
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 16px;">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <button type="button" class="btn-lime" id="reel-play-toggle" style="padding: 10px 22px; font-size: 0.9rem;">
+              Pause
+            </button>
+            <button type="button" class="filter-tab" id="reel-sound-toggle">Audio: Off</button>
+            <button type="button" class="filter-tab" id="reel-prev-btn">Prev</button>
+            <button type="button" class="filter-tab" id="reel-next-btn">Next</button>
+          </div>
+          <span id="reel-counter" style="font-variant-numeric: tabular-nums; font-size: 0.9rem; color: var(--text-muted);">
+            01 / 05
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJECT CASE STUDY MODAL -->
+    <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="proj-modal-title">
+      <div class="modal-dialog">
+        <button type="button" class="modal-close" data-close-modal aria-label="Close project details">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+
+        <div id="project-modal-body">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- ALL PROJECTS MODAL -->
+    <div class="modal-backdrop" id="all-projects-modal" role="dialog" aria-modal="true" aria-labelledby="all-proj-title">
+      <div class="modal-dialog">
+        <button type="button" class="modal-close" data-close-modal aria-label="Close all projects gallery">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+        <h3 id="all-proj-title" class="section-heading" style="margin-bottom: 14px;">All Projects</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px;" id="project-filters">
+          <button type="button" class="filter-tab active" data-filter="all">All</button>
+          <button type="button" class="filter-tab" data-filter="2D Animation">2D Animation</button>
+          <button type="button" class="filter-tab" data-filter="Motion Graphics">Motion Graphics</button>
+          <button type="button" class="filter-tab" data-filter="Animated Short">Animated Short</button>
+          <button type="button" class="filter-tab" data-filter="Music Video">Music Video</button>
+        </div>
+        <div class="projects-grid" id="all-projects-grid" style="grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT MODAL -->
+    <div class="modal-backdrop" id="about-modal" role="dialog" aria-modal="true" aria-labelledby="about-modal-title">
+      <div class="modal-dialog">
+        <button type="button" class="modal-close" data-close-modal aria-label="Close about modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; align-items: start;">
+          <div class="about-poster" style="aspect-ratio: 4/3; cursor: default;">
+            <div class="about-poster-words" aria-hidden="true">
+              <span>FOCUS</span>
+              <span>DISCIPLINE</span>
+              <span>CONSISTENCY</span>
+            </div>
+            <img
+              src="/src/assets/images/about_dikshant_ink.png"
+              alt="Inked portrait of Dikshant"
+              class="about-poster-portrait"
+              referrerpolicy="no-referrer"
+            />
+          </div>
+          <div>
+            <h3 id="about-modal-title" class="section-heading" style="margin-bottom: 12px;">About Dikshant</h3>
+            <p style="color: var(--text-muted); line-height: 1.72; margin: 0 0 14px;">
+              Based in India, I craft expressive frame-by-frame 2D animation, crisp motion graphics, and kinetic music visuals for creators, indie artists, and playful brands worldwide.
+            </p>
+            <p style="color: var(--text-muted); line-height: 1.72; margin: 0 0 18px;">
+              Every frame starts with messy pencil thumbnails, strong silhouettes, and intentional timing on 1s and 2s — then evolves through color scripting and snappy After Effects compositing.
+            </p>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 16px;">
+              <div>
+                <div class="font-marker" style="font-size: 1.6rem; color: var(--lime);">5+</div>
+                <div style="font-size: 0.8rem; color: var(--text-muted);">Years Animating</div>
+              </div>
+              <div>
+                <div class="font-marker" style="font-size: 1.6rem; color: var(--sky);">40+</div>
+                <div style="font-size: 0.8rem; color: var(--text-muted);">Shipped Films</div>
+              </div>
+              <div>
+                <div class="font-marker" style="font-size: 1.6rem; color: #a78bfa;">24 fps</div>
+                <div style="font-size: 0.8rem; color: var(--text-muted);">Frame Craft</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BLOG MODAL -->
+    <div class="modal-backdrop" id="blog-modal" role="dialog" aria-modal="true" aria-labelledby="blog-modal-title">
+      <div class="modal-dialog">
+        <button type="button" class="modal-close" data-close-modal aria-label="Close sketchbook blog modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+        <h3 id="blog-modal-title" class="section-heading" style="margin-bottom: 6px;">Sketchbook &amp; Notes</h3>
+        <p style="color: var(--text-muted); margin: 0 0 22px; font-size: 0.94rem;">
+          Short breakdowns on timing, smear frames, and visual storytelling.
+        </p>
+        <div id="blog-list" style="display: grid; gap: 16px;">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTACT MODAL -->
+    <div class="modal-backdrop" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+      <div class="modal-dialog narrow">
+        <button type="button" class="modal-close" data-close-modal aria-label="Close contact form">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+        <h3 id="contact-modal-title" class="section-heading" style="margin-bottom: 6px;">
+          Let's Make Something <span style="color: var(--lime);">Dope!</span>
+        </h3>
+        <p style="color: var(--text-muted); margin: 0 0 20px; font-size: 0.93rem;">
+          Drop a quick brief for 2D animation, music videos, or motion design.
+        </p>
+        <form id="contact-form" style="display: grid; gap: 14px;">
+          <div>
+            <label for="contact-name" class="field-label">Your Name</label>
+            <input type="text" id="contact-name" class="field-input" placeholder="Aarav Mehta" required />
+          </div>
+          <div>
+            <label for="contact-email" class="field-label">Email Address</label>
+            <input type="email" id="contact-email" class="field-input" placeholder="you@studio.com" required />
+          </div>
+          <div>
+            <label for="contact-type" class="field-label">Project Type</label>
+            <select id="contact-type" class="field-input">
+              <option>2D Animated Short</option>
+              <option>Music Video</option>
+              <option>Motion Graphics / Explainer</option>
+              <option>Title Sequence &amp; Video Edit</option>
+            </select>
+          </div>
+          <div>
+            <label for="contact-msg" class="field-label">Tell me about your idea</label>
+            <textarea id="contact-msg" class="field-input" rows="4" placeholder="Timeline, vibe, references..." required></textarea>
+          </div>
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 4px;">
+            <span style="font-size: 0.85rem; color: var(--text-muted);">or email hello@dikshant.com</span>
+            <button type="submit" class="btn-lime" style="padding: 12px 26px;">Send Message</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
