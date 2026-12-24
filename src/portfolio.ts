@@ -539,18 +539,32 @@ export function initPortfolio(): void {
     revealEls.forEach((el) => el.classList.add('is-visible'));
   }
 
-  // Hero subtle parallax with pointer
+  // Hero subtle parallax + frosted glass spotlight tracking with pointer
   const parallaxTarget = document.querySelector<HTMLElement>('[data-parallax]');
-  if (parallaxTarget && window.matchMedia('(pointer: fine)').matches) {
-    window.addEventListener(
-      'mousemove',
-      (e) => {
-        const dx = (e.clientX / window.innerWidth - 0.5) * 18;
-        const dy = (e.clientY / window.innerHeight - 0.5) * 12;
-        parallaxTarget.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0)`;
-      },
-      { passive: true }
-    );
+  if (window.matchMedia('(pointer: fine)').matches) {
+    if (parallaxTarget) {
+      window.addEventListener(
+        'mousemove',
+        (e) => {
+          const dx = (e.clientX / window.innerWidth - 0.5) * 18;
+          const dy = (e.clientY / window.innerHeight - 0.5) * 12;
+          parallaxTarget.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0)`;
+        },
+        { passive: true }
+      );
+    }
+
+    document.querySelectorAll<HTMLElement>('.section-card').forEach((card) => {
+      card.addEventListener(
+        'pointermove',
+        (e) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mx', `${(e.clientX - rect.left).toFixed(0)}px`);
+          card.style.setProperty('--my', `${(e.clientY - rect.top).toFixed(0)}px`);
+        },
+        { passive: true }
+      );
+    });
   }
 
   // Scroll down cue
